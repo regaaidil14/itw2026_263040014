@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan-sneackers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color:rgb(184, 255, 255);
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40px;
+        }
+
+        .product-card {
+            background-color:white;
+            width: 400px;
+            margin: 0 auto;
+            border-radius: 16px;
+            padding: 24px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 10px 20px rgb(0 0 0 / 0.1);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 350px;
+            overflow: hidden;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-category {
+            font-size: 12px;
+            color: darkslateblue;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .product-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: gray;
+            margin-bottom: 12px;
+        }
+
+        .product-description {
+            font-size: 14px;
+            color: cadetblue;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            border-bottom: 1px solid grey;
+            padding-bottom: 20px;
+            text-align: justify;
+        }
+
+        .price-section {
+            margin-bottom: 20px;
+        }
+
+        .price-section .diskon-price {
+            font-size: 26px;
+            color: rgb(222, 31, 31);
+            font-weight: bold;
+        }
+
+        .price-section .original-price {
+            font-size: 16px;
+            color: gray;
+            text-decoration: line-through;
+            margin-left: 8px;
+        }
+        
+        .size-options-wrapper {
+            border: none;
+        }
+
+        .size-label-text {
+            font-size: 13px;
+            color: gray;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .size-options {
+            margin-bottom: 25px;
+        }
+
+        .size-options input[type="radio"] {
+            display: none;
+        }
+
+        .size-options label {
+            display: inline-block;
+            width: 44px;
+            height: 44px;
+            border: 2px solid lightgray;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 8px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: gray;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s ease;
+        }
+
+        .size-options input[type="radio"]:checked+label {
+            background-color: black;
+            color: white;
+            border-color: black;
+        }
+
+        .buy-button {
+            width: 100%;
+            padding: 16px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .buy-button:hover {
+            background-color: gray;
+        }
+
+    </style>
+</head>
+
+<body>
+    <article class="product-card">
+        <figure class="product-image">
+            <img src="img/nike.avif" alt="Nike Pegasus Plus 2">
+        </figure>
+
+        <p class="product-category">Men's Road Running Shoes</p>
+        <h3 class="product-title">Nike Pegasus Plus 2</h3>
+
+        <p class="product-description">Nike Pegasus Plus 2 merupakan sepatu lari yang dirancang untuk memberikan kenyamanan, responsivitas, dan performa optimal saat berlari. Sepatu ini menggabungkan bantalan yang empuk dengan teknologi busa responsif untuk menghasilkan langkah yang ringan dan bertenaga. Desainnya modern dan sporty, sehingga cocok digunakan untuk aktivitas lari harian, latihan jarak menengah hingga jauh, maupun kegiatan sehari-hari.</p>
+
+        <div class="price-section">
+            <span class="diskon-price">IDR 2.499.000</span>
+            <del class="original-price">IDR 2.629.000</del>
+        </div>
+
+        <form action="">
+        <fieldset class="size-options-wrapper">
+            <legend class="size-label-text">Pilih Ukuran (EU)</legend>
+            <div class="size-options">
+                <input type="radio" name="size" id="s40" value="40">
+                <label for="s40">40</label>
+
+                <input type="radio" name="size" id="s41" value="41">
+                <label for="s41">41</label>
+
+                <input type="radio" name="size" id="s42" value="42">
+                <label for="s42">42</label>
+
+                <input type="radio" name="size" id="s43" value="43">
+                <label for="s43">43</label>
+
+                <input type="radio" name="size" id="s44" value="44">
+                <label for="s44">44</label>
+
+                <input type="radio" name="size" id="s45" value="45">
+                <label for="s45">45</label>
+                
+                <input type="radio" name="size" id="s46" value="46">
+                <label for="s46">46</label>
+            </div>
+        </fieldset>
+        </form>
+
+        <button class="buy-button" type="submit">Tambahkan Ke Keranjang</button>
+    </article>
+</body>
+
+</html>
